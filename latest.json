@@ -1,0 +1,7 @@
+{
+  "versionCode": 61,
+  "versionName": "1.9.0",
+  "apkUrl": "https://prinpea.github.io/OfflineDocumentReader/docbox-1.9.0-release.apk",
+  "changelog": "1. 新增启动时自动检查更新\n2. 新增手动检查更新\n3. 长文档图片改为缩略图加载，降低百张图片时的频闪和闪退\n4. 图片预览、下载仍使用原图\n5. 新增在线隐私政策入口",
+  "force": false
+}
