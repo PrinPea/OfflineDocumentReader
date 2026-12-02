@@ -1,2 +1,2 @@
 # OfflineDocumentReader
-Privacy Policy for Offline Document Reader
+Offline Document Reader
