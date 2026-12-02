@@ -1,7 +1,0 @@
-{
-  "versionCode": 80,
-  "versionName": "2.1.12",
-  "apkUrl": "https://prinpea.github.io/OfflineDocumentReader/docbox-2.1.12-release.apk",
-  "changelog": "1. 深色模式滤镜覆盖整个页面，文字和图片统一降低亮度\n2. 主界面搜索图标 24px 并微调位置\n3. 文档查找结果点击跳转并加粗关键词\n4. WebDAV 云端备份、分片上传和恢复\n5. 文件夹固定/弹窗、文档相对新建和副本",
-  "force": false
-}
