@@ -1,7 +1,0 @@
-{
-  "versionCode": 75,
-  "versionName": "2.1.7",
-  "apkUrl": "https://prinpea.github.io/OfflineDocumentReader/docbox-2.1.7-release.apk",
-  "changelog": "1. 新增 WebDAV 云端备份，支持分片上传和云端恢复\n2. 云端备份默认不包含历史版本和缩略图，减小文件体积\n3. 文件夹改为顶部弹窗选择，当前文件夹跨重启保持\n4. 文档菜单新增创建副本、在上方/下方新建文档\n5. 更新 APP 图标\n6. 文件夹名称与图标对齐微调\n7. 调整字体高亮顺序，更新高亮灰色和字体橙/黄色\n8. 滚轮透明度进一步降低",
-  "force": false
-}
