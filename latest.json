@@ -1,7 +1,0 @@
-{
-  "versionCode": 85,
-  "versionName": "2.1.17",
-  "apkUrl": "https://prinpea.github.io/OfflineDocumentReader/docbox-2.1.17-release.apk",
-  "changelog": "1. 修复相册选择图片时页面闪烁\n2. 相册支持切换不同相册/文件夹\n3. 更新和备份提醒使用透明模糊弹窗\n4. 主界面新建按钮接近全透明\n5. 键盘自动上移、云端分片备份等功能",
-  "force": false
-}
