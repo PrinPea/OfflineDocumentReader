@@ -1,0 +1,7 @@
+{
+  "versionCode": 93,
+  "versionName": "2.1.25",
+  "apkUrl": "https://prinpea.github.io/OfflineDocumentReader/docbox-2.1.25-release.apk",
+  "changelog": "1. 文档工具栏新增引用、有序列表、无序列表\n2. 工具栏顺序调整为加粗/删除/斜体/颜色/高亮/引用/列表/缩进/图片\n3. 撤销、重做移动到右上角更多菜单旁\n4. 修复文档副本/新建延迟和图片优化弹窗",
+  "force": false
+}
