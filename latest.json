@@ -1,0 +1,7 @@
+{
+  "versionCode": 100,
+  "versionName": "2.1.32",
+  "apkUrl": "https://prinpea.github.io/OfflineDocumentReader/docbox-2.1.32-release.apk",
+  "changelog": "1. 修复相册字体未生效的问题\n2. 相册字体与主界面统一\n3. 相册标题/下拉框/按钮位置微调\n4. 待办清单透明框、同行显示",
+  "force": false
+}
