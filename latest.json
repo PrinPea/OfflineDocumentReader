@@ -1,0 +1,7 @@
+{
+  "versionCode": 99,
+  "versionName": "2.1.31",
+  "apkUrl": "https://prinpea.github.io/OfflineDocumentReader/docbox-2.1.31-release.apk",
+  "changelog": "1. 应用内相册字体统一为主界面字体\n2. 选择图片/相册名称整体右移 15px\n3. 相册名称框两侧向内收缩 10px\n4. 取消/完成按钮整体左移 10px\n5. 待办清单透明框和同行显示",
+  "force": false
+}
