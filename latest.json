@@ -1,0 +1,7 @@
+{
+  "versionCode": 90,
+  "versionName": "2.1.22",
+  "apkUrl": "https://prinpea.github.io/OfflineDocumentReader/docbox-2.1.22-release.apk",
+  "changelog": "1. 修复主界面搜索和文档查找无法精确定位的问题\n2. 查找支持跨文字样式匹配\n3. 主界面搜索保留上次输入的关键词\n4. 文档副本/新建速度优化\n5. 文字颜色、相册、历史删除等功能",
+  "force": false
+}
