@@ -1,7 +1,0 @@
-{
-  "versionCode": 86,
-  "versionName": "2.1.18",
-  "apkUrl": "https://prinpea.github.io/OfflineDocumentReader/docbox-2.1.18-release.apk",
-  "changelog": "1. 修复键盘未弹出时滑动文档自动跳回光标的问题\n2. 相册顶部选择和相册栏加宽，统一菜单字号并适配状态栏/导航栏\n3. 历史编辑支持永久删除单个版本\n4. 相册支持切换不同相册/文件夹\n5. 更新和备份提醒透明模糊弹窗、新建按钮接近全透明",
-  "force": false
-}
