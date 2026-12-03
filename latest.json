@@ -1,7 +1,0 @@
-{
-  "versionCode": 97,
-  "versionName": "2.1.29",
-  "apkUrl": "https://prinpea.github.io/OfflineDocumentReader/docbox-2.1.29-release.apk",
-  "changelog": "1. 待办清单复选框改为透明背景，文字与勾选框保持同一行\n2. 引用、清除格式、待办清单、插入链接换成新图标\n3. 新图标适配浅色/深色模式\n4. 对齐、标题、待办、链接等工具栏功能",
-  "force": false
-}
