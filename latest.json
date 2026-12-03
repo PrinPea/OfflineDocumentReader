@@ -1,7 +1,0 @@
-{
-  "versionCode": 96,
-  "versionName": "2.1.28",
-  "apkUrl": "https://prinpea.github.io/OfflineDocumentReader/docbox-2.1.28-release.apk",
-  "changelog": "1. 文档工具栏新增清除格式、对齐方式、标题层级、待办清单、插入链接\n2. 工具栏顺序调整为图片后依次排列\n3. 支持任务清单勾选、左中右对齐、H1-H3\n4. 下划线、引用、列表、搜索等功能保留",
-  "force": false
-}
