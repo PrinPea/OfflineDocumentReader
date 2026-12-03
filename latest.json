@@ -1,7 +1,0 @@
-{
-  "versionCode": 88,
-  "versionName": "2.1.20",
-  "apkUrl": "https://prinpea.github.io/OfflineDocumentReader/docbox-2.1.20-release.apk",
-  "changelog": "1. 调整新增文字高亮青色为更柔和的浅青色\n2. 文字颜色新增青色和紫灰色\n3. 相册布局、历史删除、滑动和键盘修复\n4. 云端备份、透明提醒弹窗等功能",
-  "force": false
-}
