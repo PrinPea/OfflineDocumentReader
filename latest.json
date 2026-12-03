@@ -1,7 +1,0 @@
-{
-  "versionCode": 92,
-  "versionName": "2.1.24",
-  "apkUrl": "https://prinpea.github.io/OfflineDocumentReader/docbox-2.1.24-release.apk",
-  "changelog": "1. 调整文字颜色中的紫灰色\n2. 创建副本和新建文档速度修复\n3. 图片优化弹窗仅在缺少缩略图时出现\n4. 搜索定位、相册、历史删除等功能",
-  "force": false
-}
