@@ -1,0 +1,8 @@
+{
+  "versionCode": 103,
+  "versionName": "2.1.35",
+  "apkUrl": "https://prinpea.github.io/OfflineDocumentReader/docbox-2.1.35-release.apk",
+  "sha256": "028D036DE535B958A3AEFDDDA9A859700464A2D4B425B99D5B02BFFD5D8916BC",
+  "changelog": "1. 应用内自动更新：检查到新版本后直接在应用里下载并唤起系统安装，不再跳浏览器（可看进度，失败可改用浏览器）\n2. 修复从其它 App / 备忘录粘贴图片后仍不显示的问题（含原生粘贴）\n3. 图片预览里的破图改成“图片无法显示”占位\n4. 修复恢复历史版本后图片丢失\n5. 包含 2.1.33 ~ 2.1.34 的全部修复：待办清单、导出样式、图片迁移、PDF 副本、搜索定位、查找替换",
+  "force": false
+}
