@@ -1,0 +1,8 @@
+{
+  "versionCode": 105,
+  "versionName": "2.1.37",
+  "apkUrl": "https://prinpea.github.io/OfflineDocumentReader/docbox-2.1.37-release.apk",
+  "sha256": "F90687DA9D801ABB968EDF147646510074B30899C223582904672C5377BCA5A0",
+  "changelog": "1. 修复插入图片时页面闪一下、甚至回到主界面的问题：图片改为先压缩到最长边 1600 再插入，不再把原图塞进页面\n2. 插入图片不再在文档里留下大段图片数据，保存更快更省内存\n3. 修正“图片错误”占位图（浅色模式）\n4. 其余与 2.1.36 相同：应用内自动更新、粘贴图片、预览占位、历史恢复、待办清单与导出样式",
+  "force": false
+}
