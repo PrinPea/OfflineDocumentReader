@@ -1,0 +1,8 @@
+{
+  "versionCode": 106,
+  "versionName": "2.1.38",
+  "apkUrl": "https://prinpea.github.io/OfflineDocumentReader/docbox-2.1.38-release.apk",
+  "sha256": "944CF8EC01EDD05BD4E675A7C386793244775FC994121F4747E0B3E95D7005DA",
+  "changelog": "1. 修复多选插入图片只进最后一张\n2. 图片“下载/放大查看”恢复为原图（≤5MB 的原图会完整保留），不再只有压缩版\n3. 修复透明底 PNG/WebP 插入后背景变黑\n4. 粘贴图片新增兜底与诊断：读不到剪贴板图片时会给出剪贴板信息，便于排查\n5. 其余与 2.1.37 相同：插入不再闪退/回主界面、应用内更新、预览占位、待办清单与导出样式",
+  "force": false
+}
