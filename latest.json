@@ -1,0 +1,8 @@
+{
+  "versionCode": 104,
+  "versionName": "2.1.36",
+  "apkUrl": "https://prinpea.github.io/OfflineDocumentReader/docbox-2.1.36-release.apk",
+  "sha256": "9419756E369C27D27C0F46CB53F66D1685217D410F8718626A1E12FA279EF746",
+  "changelog": "1. 修正“图片错误”占位图（浅色模式）\n2. 其余内容与 2.1.35 相同：应用内自动更新、粘贴图片修复、预览占位、历史恢复图片、待办清单与导出样式",
+  "force": false
+}
