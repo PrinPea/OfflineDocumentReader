@@ -1,8 +1,0 @@
-{
-  "versionCode": 107,
-  "versionName": "2.1.39",
-  "apkUrl": "https://prinpea.github.io/OfflineDocumentReader/docbox-2.1.39-release.apk",
-  "sha256": "655FBDB47492DA9A743E645301133A7E9FFF9E305AFE01EEA02E4653FF5CCF52",
-  "changelog": "1. 工具栏“减少缩进 / 增加缩进”换成新图标，浅色/深色各一套\n2. 其余与 2.1.38 相同：多选插入、原图下载、透明 PNG、粘贴诊断、应用内更新",
-  "force": false
-}
