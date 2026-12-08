@@ -1,0 +1,8 @@
+{
+  "versionCode": 108,
+  "versionName": "2.1.40",
+  "apkUrl": "https://prinpea.github.io/OfflineDocumentReader/docbox-2.1.40-release.apk",
+  "sha256": "101504FD65A36A8294017DADCF330D9FD31187809FBA71B4E142A0B3DE6AC62D",
+  "changelog": "1. 主界面搜索不再只显示前 100 条：显示“共 N 条匹配”，底部可点“显示更多”分页加载\n2. 文件夹列表显示每个文件夹的文档数：全部文档（N）、文件夹名（N）、未分类（N）\n3. 文件夹管理里每个文件夹名后也带文档数\n4. 其余与 2.1.39 相同：缩进图标、多选插入、原图下载、透明 PNG、应用内更新",
+  "force": false
+}
