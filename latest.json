@@ -1,8 +1,0 @@
-{
-  "versionCode": 109,
-  "versionName": "2.1.41",
-  "apkUrl": "https://prinpea.github.io/OfflineDocumentReader/docbox-2.1.41-release.apk",
-  "sha256": "037D0B55FA013DFFB192E0AAAB29A42218760E9FBDA7611D8552DE38DD6CD8B1",
-  "changelog": "1. 「导出 / 分享」新增「导出图片」：把文档导成白底长图，保存到 下载/DocBox/标题.png\n2. 长文档自动拆成多张图（标题_1.png、标题_2.png…）\n3. 其余与 2.1.40 相同：搜索分页、文件夹文档数、缩进图标、多选插入、原图下载、应用内更新",
-  "force": false
-}
