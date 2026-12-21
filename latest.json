@@ -1,0 +1,8 @@
+{
+  "versionCode": 110,
+  "versionName": "2.1.42",
+  "apkUrl": "https://prinpea.github.io/OfflineDocumentReader/docbox-2.1.42-release.apk",
+  "sha256": "8FB6871165A638DCD9D4CBA644FF398095C053DE8D85BF276D601128278CD15E",
+  "changelog": "1. 导出图片的背景改为跟随当前主题（浅色米黄 / 深色），不再固定白底\n2. 去掉导出图片底部的“DocBox · 日期”页脚\n3. 修复长文档导出“生成图片失败”和页面卡死：改用独立 iframe 分块渲染，避免内存峰值\n4. 长文档分块更合理（2400px 一张），修复之前被拆成几十张小图的问题\n5. 其余与 2.1.41 相同",
+  "force": false
+}
